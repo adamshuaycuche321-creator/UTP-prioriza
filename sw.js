@@ -1,5 +1,5 @@
 /* UTP Prioriza · service worker: funciona sin conexión y permite instalar la app. */
-const VERSION = 'utp-prioriza-v2.1.0';
+const VERSION = 'utp-prioriza-v2.1.1';
 const SHELL = ['./', 'index.html', 'i18n-qu.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
